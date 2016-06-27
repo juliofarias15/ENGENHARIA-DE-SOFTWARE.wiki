@@ -7,3 +7,5 @@ Sumário
 [REDMINE](https://github.com/juliofarias15/Resumos/blob/master/README.md)  
 
 [Git](https://github.com/juliofarias15/Resumos/blob/master/Git)
+
+[Modelo Cascata Pura](https://github.com/juliofarias15/Resumos/blob/master/Modelo%20Cascata%20Pura)
